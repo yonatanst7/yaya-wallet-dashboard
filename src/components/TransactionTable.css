@@ -1,0 +1,131 @@
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.transaction-table thead {
+  background: #f5f7fa;
+  border-bottom: 2px solid #e1e8ed;
+}
+
+.transaction-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.transaction-table tbody tr {
+  border-bottom: 1px solid #e1e8ed;
+  transition: background-color 0.2s ease;
+}
+
+.transaction-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.transaction-table td {
+  padding: 14px 16px;
+  color: #34495e;
+  font-size: 14px;
+}
+
+.transaction-id {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  color: #7f8c8d;
+}
+
+/* Transaction type indicators */
+.transaction-row.incoming {
+  border-left: 4px solid #27ae60;
+}
+
+.transaction-row.outgoing {
+  border-left: 4px solid #e74c3c;
+}
+
+.amount {
+  font-weight: 600;
+}
+
+.amount.incoming {
+  color: #27ae60;
+}
+
+.amount.outgoing {
+  color: #e74c3c;
+}
+
+.amount-indicator {
+  margin-right: 4px;
+  font-weight: bold;
+}
+
+.transaction-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.transaction-badge.incoming {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.transaction-badge.outgoing {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px !important;
+  color: #95a5a6;
+  font-style: italic;
+}
+
+/* Responsive design */
+@media (max-width: 1024px) {
+  .transaction-table {
+    font-size: 13px;
+  }
+  
+  .transaction-table th,
+  .transaction-table td {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    margin: 0 -16px;
+    border-radius: 0;
+  }
+  
+  .transaction-table th,
+  .transaction-table td {
+    padding: 8px;
+    font-size: 12px;
+  }
+  
+  .transaction-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+  }
+}
